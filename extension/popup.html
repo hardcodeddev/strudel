@@ -1,0 +1,25 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <style>
+      body { font: 14px system-ui, sans-serif; width: 260px; margin: 0; padding: 16px; color: #1a1a1a; }
+      h1 { font-size: 15px; margin: 0 0 12px; }
+      button { width: 100%; padding: 10px; font-size: 14px; border: 0; border-radius: 8px; cursor: pointer; }
+      #fill { background: #2563eb; color: #fff; font-weight: 600; }
+      #fill:hover { background: #1d4ed8; }
+      #options { background: transparent; color: #2563eb; margin-top: 8px; }
+      #status { margin-top: 12px; min-height: 18px; font-size: 13px; color: #555; }
+      .hint { margin-top: 12px; font-size: 12px; color: #888; line-height: 1.4; }
+      kbd { background: #eee; border-radius: 4px; padding: 1px 5px; font-size: 11px; }
+    </style>
+  </head>
+  <body>
+    <h1>Job Application Autofill</h1>
+    <button id="fill">Autofill this page</button>
+    <button id="options">Edit my profile</button>
+    <div id="status"></div>
+    <p class="hint">Tip: press <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>F</kbd> on any application to fill it.</p>
+    <script src="popup.js"></script>
+  </body>
+</html>

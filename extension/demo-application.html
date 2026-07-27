@@ -1,0 +1,39 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Demo Job Application</title>
+    <style>
+      body { font: 15px system-ui, sans-serif; max-width: 560px; margin: 40px auto; padding: 0 20px; }
+      label { display: block; margin: 14px 0 4px; font-weight: 600; }
+      input, select, textarea { width: 100%; box-sizing: border-box; padding: 8px; }
+    </style>
+  </head>
+  <body>
+    <h1>Acme Corp — Software Engineer</h1>
+    <p>A sample application form for testing the autofill extension. Load the extension, fill your
+       profile in the options page, open this file, then press <strong>Alt+Shift+F</strong>.</p>
+    <form>
+      <label for="fn">First name</label><input id="fn" name="first_name" autocomplete="given-name" />
+      <label for="ln">Last name</label><input id="ln" name="last_name" autocomplete="family-name" />
+      <label for="em">Email address</label><input id="em" name="email" type="email" />
+      <label for="ph">Phone</label><input id="ph" name="phone" />
+      <label for="li">LinkedIn Profile</label><input id="li" name="linkedin_url" />
+      <label for="co">Current Company</label><input id="co" name="company" />
+      <label for="ti">Current Job Title</label><input id="ti" name="job_title" />
+      <label for="ct">Country</label>
+      <select id="ct" name="country">
+        <option value="">Select…</option>
+        <option>United States</option>
+        <option>Canada</option>
+        <option>United Kingdom</option>
+      </select>
+      <label>Are you legally authorized to work in the US?</label>
+      <label><input type="radio" name="work_auth" value="yes" /> Yes</label>
+      <label><input type="radio" name="work_auth" value="no" /> No</label>
+      <label for="msg">Anything else you'd like us to know?</label>
+      <textarea id="msg" name="additional_information"></textarea>
+      <p><button type="button">Submit</button></p>
+    </form>
+  </body>
+</html>
